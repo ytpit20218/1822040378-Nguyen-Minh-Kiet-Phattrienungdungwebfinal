@@ -1,0 +1,18 @@
+{
+  "name": "online-classroom-mern",
+  "version": "1.0.0",
+  "description": "Hệ thống Lớp học Trực tuyến (Online Classroom - EduSphere) - Đồ án Cuối kỳ môn Lập trình Web (MERN Stack)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "server": "node backend/server.js",
+    "seed": "node backend/utils/seeder.js",
+    "client": "npm --prefix frontend run dev",
+    "dev": "concurrently \"node backend/server.js\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
