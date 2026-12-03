@@ -1,8 +1,10 @@
 # 🎓 HỆ THỐNG LỚP HỌC TRỰC TUYẾN (ONLINE CLASSROOM - EDUSPHERE)
 
-> **Đồ án Cuối kỳ - Học phần: Lập trình Web**  
-> **Công nghệ:** MERN Stack (MongoDB, Express.js, React.js, Node.js)  
-> **Sinh viên thực hiện:** Nguyễn Minh Kiệt (MSSV: 1822040378)
+> **Trường Đại học Công nghệ Đồng Nai (DNTU)** — Khoa Công nghệ Thông tin  
+> **Đồ án Cuối kỳ - Học phần:** Phát triển ứng dụng web (`22DTH1 - 037021004` • Phòng `A111-Online` • Tiết `13 - 15`)  
+> **Giảng viên hướng dẫn:** Trần Sơn Hải (`0932947396`)  
+> **Sinh viên thực hiện:** Nguyễn Minh Kiệt (MSSV: `1822040378`)  
+> **Công nghệ:** MERN Stack (MongoDB, Express.js, React.js, Node.js)
 
 ---
 
